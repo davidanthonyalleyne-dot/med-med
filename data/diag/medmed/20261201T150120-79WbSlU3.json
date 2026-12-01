@@ -1,0 +1,25 @@
+{
+ "app": "medmed",
+ "at": "2026-12-01T15:01:20.657Z",
+ "kind": "tap blocked",
+ "msg": "div#sSlide over button.row.later",
+ "state": {
+  "v": "11/30/2026 23:04:15",
+  "route": "/med-med/#today",
+  "w": 393,
+  "h": 793,
+  "vv": "393x793+0",
+  "y": 0,
+  "body": "",
+  "focus": "body",
+  "dialogs": 1,
+  "standalone": true,
+  "os": "18.7",
+  "browser": "Version/26",
+  "online": true,
+  "up": 2
+ },
+ "crumbs": [
+  "0.9s tap button.row"
+ ]
+}

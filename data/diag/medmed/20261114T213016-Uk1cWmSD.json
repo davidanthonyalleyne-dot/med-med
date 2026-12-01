@@ -1,0 +1,31 @@
+{
+ "app": "medmed",
+ "at": "2026-11-14T21:30:16.771Z",
+ "kind": "tap ignored",
+ "msg": "button.rxrow",
+ "state": {
+  "v": "11/14/2026 13:12:00",
+  "route": "/med-med/#print",
+  "w": 393,
+  "h": 793,
+  "vv": "393x793+0",
+  "y": 201,
+  "body": "",
+  "focus": "body",
+  "dialogs": 0,
+  "standalone": true,
+  "os": "18.7",
+  "browser": "Version/26",
+  "online": true,
+  "up": 34
+ },
+ "crumbs": [
+  "7.8s tap button.x",
+  "11.7s tap button.tab",
+  "11.7s route /med-med/#month",
+  "16.7s tap button.tab",
+  "16.7s route /med-med/#today",
+  "18.7s tap button.tab",
+  "18.7s route /med-med/#print"
+ ]
+}

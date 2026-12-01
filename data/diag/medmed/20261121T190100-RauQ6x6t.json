@@ -1,0 +1,18 @@
+{
+ "app": "medmed",
+ "at": "2026-11-21T19:01:00.795Z",
+ "kind": "sync",
+ "msg": "Error Domain=NSURLErrorDomain Code=-999 \"cancelled\" UserInfo={<id>=https://identitytoolkit.googleapis.com/v1/accounts:signUp <id>=https://identitytoolkit.googleapis.com/v1/accounts:signUp <id>=(\n    \"LocalDataTask <<id>>.<5>\"\n), <id>=LocalDataTask <<id>>.<5>, <id>=cancelled}",
+ "state": {
+  "native": "ios",
+  "v": "1.0 (10)",
+  "tab": "today",
+  "orientation": "portrait",
+  "w": "402",
+  "os": "27.2",
+  "h": "874",
+  "model": "iPhone",
+  "sync": "loading"
+ },
+ "crumbs": []
+}
