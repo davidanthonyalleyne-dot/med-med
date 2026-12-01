@@ -32,6 +32,15 @@ service cloud.firestore {
                     && request.resource.data.keys().hasOnly(['at']);
     }
 
+    // The household's medication list (names, doses, schedules).
+    match /households/{household}/meds/{med} {
+      allow read: if request.auth != null && household.size() == 19;
+      allow write: if request.auth != null
+                   && household.size() == 19
+                   && med.matches('^[a-z]{3,20}$')
+                   && request.resource.data.size() <= 20;
+    }
+
     // Problem reports from David's apps (script errors, taps that did nothing). No app data.
     // Apps can only add entries; only the collector Action (its anonymous user, below) can read and
     // remove them. If the collector ever signs in afresh, its run log names the new uid to put here.
