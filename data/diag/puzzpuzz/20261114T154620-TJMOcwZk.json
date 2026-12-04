@@ -1,0 +1,28 @@
+{
+ "app": "puzzpuzz",
+ "at": "2026-11-14T15:46:20.196Z",
+ "kind": "tap blocked",
+ "msg": "canvas.pc over button#backBtn",
+ "state": {
+  "v": "2026-11-13-clusters",
+  "route": "/PuzzPuzz/",
+  "w": 393,
+  "h": 793,
+  "vv": "393x793+0",
+  "y": 0,
+  "body": "",
+  "focus": "body",
+  "dialogs": 0,
+  "standalone": true,
+  "os": "18.7",
+  "browser": "Version/26",
+  "online": true,
+  "up": 83
+ },
+ "crumbs": [
+  "8.2s tap button#resumeBtn",
+  "13.2s tap svg",
+  "14.7s tap svg",
+  "42.5s tap svg"
+ ]
+}
