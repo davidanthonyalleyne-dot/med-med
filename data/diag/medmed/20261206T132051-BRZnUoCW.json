@@ -1,0 +1,27 @@
+{
+ "app": "medmed",
+ "at": "2026-12-06T13:20:51.853Z",
+ "kind": "tap blocked",
+ "msg": "div.sheet over button.row.later",
+ "state": {
+  "v": "12/06/2026 04:26:07",
+  "route": "/med-med/#today",
+  "w": 393,
+  "h": 793,
+  "vv": "393x793+-72",
+  "y": -72,
+  "body": "",
+  "focus": "button.pick",
+  "dialogs": 1,
+  "standalone": true,
+  "os": "18.7",
+  "browser": "Version/26",
+  "online": true,
+  "up": 9
+ },
+ "crumbs": [
+  "1.1s tap span.pill",
+  "2.3s tap button.pick",
+  "7.6s tap span.what"
+ ]
+}
