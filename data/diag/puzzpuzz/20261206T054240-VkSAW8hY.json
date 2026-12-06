@@ -1,0 +1,28 @@
+{
+ "app": "puzzpuzz",
+ "at": "2026-12-06T05:42:40.778Z",
+ "kind": "tap blocked",
+ "msg": "div#peek over button#picBtn",
+ "state": {
+  "v": "2026-11-14-smithsonian",
+  "route": "/PuzzPuzz/",
+  "w": 393,
+  "h": 793,
+  "vv": "393x793+59",
+  "y": 59,
+  "body": "",
+  "focus": "div#peek",
+  "dialogs": 1,
+  "standalone": true,
+  "os": "18.7",
+  "browser": "Version/27",
+  "online": true,
+  "up": 323
+ },
+ "crumbs": [
+  "1.9s tap button#resumeBtn",
+  "3.1s tap button#picBtn",
+  "11.6s tap div#peek",
+  "317.7s tap span"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "app": "medmed",
+ "at": "2026-12-06T03:13:04.129Z",
+ "kind": "load failed",
+ "msg": "script https://apis.google.com/js/api.js",
+ "state": {
+  "v": "12/05/2026 20:10:38",
+  "route": "/med-med/#today",
+  "w": 393,
+  "h": 793,
+  "vv": "393x793+0",
+  "y": 0,
+  "body": "",
+  "focus": "button.pick",
+  "dialogs": 1,
+  "standalone": true,
+  "os": "18.7",
+  "browser": "Version/26",
+  "online": true,
+  "up": 1
+ },
+ "crumbs": [
+  "0.9s tap span.pill"
+ ]
+}
