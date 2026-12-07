@@ -1,0 +1,18 @@
+{
+ "app": "medmed",
+ "at": "2026-11-25T12:32:12.180Z",
+ "kind": "sync",
+ "msg": "Error Domain=NSURLErrorDomain Code=-1001 \"The request timed out.\" UserInfo={<id>=-2102, NSUnderlyingError=0x300c40510 {Error Domain=<id> Code=-1001 \"(null)\" UserInfo={<id>=-2102, <id>=4}}, <id>=LocalDataTask <<id>>.<217>, <id>=(\n    \"LocalDataTask <<id>>.<217>\"\n), <id>=The request timed out., <id>=https://identitytoolkit.googleapis.com/v1/accounts:signUp <id>=https://identitytoolkit.googleapis.com",
+ "state": {
+  "w": "1024",
+  "tab": "today",
+  "sync": "offline",
+  "h": "768",
+  "model": "iPad",
+  "os": "17.7.11",
+  "orientation": "landscape",
+  "v": "1.0 (16)",
+  "native": "ios"
+ },
+ "crumbs": []
+}
