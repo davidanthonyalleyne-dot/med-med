@@ -1,0 +1,27 @@
+{
+ "app": "medmed",
+ "at": "2026-11-26T03:22:26.651Z",
+ "kind": "tap ignored",
+ "msg": "button#famStart",
+ "state": {
+  "v": "11/25/2026 07:45:01",
+  "route": "/med-med/#print",
+  "w": 384,
+  "h": 783,
+  "vv": "384x783+0",
+  "y": 0,
+  "body": "",
+  "focus": "button.tab",
+  "dialogs": 0,
+  "standalone": true,
+  "os": "Android 17",
+  "browser": "Firefox/158",
+  "online": true,
+  "up": 10
+ },
+ "crumbs": [
+  "1.0s tap button#haveCode",
+  "3.8s tap button.tab",
+  "3.8s route /med-med/#print"
+ ]
+}
