@@ -1,0 +1,18 @@
+{
+ "app": "medmed",
+ "at": "2026-12-13T03:21:01.977Z",
+ "kind": "ios-crash",
+ "msg": "crash 10 signal 6 Namespace SIGNAL, Code 0x6 ",
+ "state": {
+  "tab": "today",
+  "sync": "loading",
+  "w": "393",
+  "model": "iPhone",
+  "orientation": "portrait",
+  "native": "ios",
+  "os": "27.2.1",
+  "h": "852",
+  "v": "1.0 (18)"
+ },
+ "crumbs": []
+}
