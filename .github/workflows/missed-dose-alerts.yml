@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      test:
+        description: "Send a test alert to every iPhone signed up"
+        type: boolean
+        default: false
 
 concurrency:
   group: missed-dose-alerts
@@ -40,4 +45,5 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           APNS_KEY_P8: ${{ secrets.APNS_KEY_P8 }}
           APNS_KEY_ID: ${{ secrets.APNS_KEY_ID }}
+          TEST_PUSH: ${{ inputs.test && '1' || '' }}
         run: python scripts/check_missed.py

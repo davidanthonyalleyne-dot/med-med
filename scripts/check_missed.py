@@ -287,11 +287,21 @@ def main():
             "url": "./#today",
         })))
 
+    test = os.environ.get("TEST_PUSH") == "1"
+    if test:
+        # Manual check that iPhone alerts get through: one test alert, iPhones only, nothing recorded.
+        outgoing = [(f"test{now:%H%M%S}", "test alert", json.dumps({
+            "title": "Med Med alerts are working",
+            "body": f"This is a test from the alert checker. {pet}'s dose alerts will look like this.",
+            "tag": "test", "url": "./#today"}))]
+
     if not outgoing:
         log(f"{now:%a %H:%M}: nothing to alert")
         return
 
     subs = [plain({"mapValue": d}) | {"_name": d["name"]} for d in store.list("subs")]
+    if test:
+        subs = [x for x in subs if str(x.get("endpoint", "")).startswith(APNS_HOST)]
     log(f"{len(outgoing)} alert(s), {len(subs)} phone(s) signed up for alerts")
 
     failed = []
@@ -300,7 +310,7 @@ def main():
             log(f"[dry run] would alert: {payload}")
             continue
         # Claim the alert first so two overlapping runs can't both send it.
-        if store.create("alerts", marker, {"at": {"stringValue": now.isoformat()}}) not in (200, 201):
+        if not test and store.create("alerts", marker, {"at": {"stringValue": now.isoformat()}}) not in (200, 201):
             log(f"{label}: another run already sent this alert")
             continue
         sent = 0
