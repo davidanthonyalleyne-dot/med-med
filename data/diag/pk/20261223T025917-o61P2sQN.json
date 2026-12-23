@@ -1,0 +1,36 @@
+{
+ "app": "pk",
+ "at": "2026-12-23T02:59:17.259Z",
+ "kind": "rejection",
+ "msg": "Failed to start the audio device ",
+ "state": {
+  "v": "12/22/2026 17:49:05",
+  "route": "/pk/",
+  "w": 402,
+  "h": 660,
+  "vv": "402x660+0",
+  "y": 0,
+  "body": "",
+  "focus": "body",
+  "dialogs": 0,
+  "standalone": false,
+  "os": "18.7",
+  "browser": "Version/27",
+  "online": true,
+  "up": 1159
+ },
+ "crumbs": [
+  "30.3s tap button#pause",
+  "32.4s tap button",
+  "36.5s tap button",
+  "49.5s tap button#pause",
+  "60.1s tap button",
+  "60.4s tap button",
+  "126.2s hidden",
+  "156.8s visible",
+  "172.6s hidden",
+  "1118.0s visible",
+  "1148.0s hidden",
+  "1159.2s visible"
+ ]
+}

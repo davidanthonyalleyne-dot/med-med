@@ -1,0 +1,25 @@
+{
+ "app": "pk",
+ "at": "2026-12-23T03:43:58.350Z",
+ "kind": "tap blocked",
+ "msg": "canvas over div#mapwrap",
+ "state": {
+  "v": "12/22/2026 22:18:00",
+  "route": "/pk/",
+  "w": 402,
+  "h": 660,
+  "vv": "402x660+0",
+  "y": 0,
+  "body": "",
+  "focus": "body",
+  "dialogs": 0,
+  "standalone": false,
+  "os": "18.7",
+  "browser": "Version/27",
+  "online": true,
+  "up": 13
+ },
+ "crumbs": [
+  "2.0s tap button#start"
+ ]
+}
