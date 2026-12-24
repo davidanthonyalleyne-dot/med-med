@@ -1,0 +1,24 @@
+name = "medmed-alerts"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+# "watch" works out alerts but sends nothing. "live" sends.
+# The Firebase and VAPID values here are the public halves, the same ones the web page carries.
+[vars]
+MODE = "watch"
+FIREBASE_KEY = "AIzaSyCSbU0lGluahdHRZTG-DgG1eYW5YbE05Ss"
+FIREBASE_PROJECT = "med-med-3bf8c"
+VAPID_PUBLIC = "BJcfSGrWLc41Sl3dB2QFzWKLceBMdahq1cNhPoDuuhmTO7B_ZInAxzuuWG-5ZNo6NcPyS__ZcJ4sGJpaQsz5k-Q"
+
+[[durable_objects.bindings]]
+name = "CHECKER"
+class_name = "Checker"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Checker"]
