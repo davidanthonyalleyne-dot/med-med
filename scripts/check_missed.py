@@ -311,7 +311,7 @@ def main():
             continue
         # Claim the alert first so two overlapping runs can't both send it.
         if not test and store.create("alerts", marker, {"at": {"stringValue": now.isoformat()}}) not in (200, 201):
-            log(f"{label}: another run already sent this alert")
+            log("Another run already sent this alert")  # the log is public: never say which dose
             continue
         sent = 0
         for sub in subs:
@@ -322,7 +322,7 @@ def main():
                 try:
                     code, text = apns.send(sub["endpoint"], apns_payload(json.loads(payload)), marker)
                 except Exception as e:  # network trouble: try the others
-                    log(f"Apple push failed: {e}")
+                    log(f"Apple push failed: {type(e).__name__}")
                     continue
                 if code == 200:
                     sent += 1
@@ -347,13 +347,13 @@ def main():
                     store.delete(sub["_name"].split(f"/households/{household}/", 1)[1])
                     log("Removed a phone that turned alerts off")
                 else:
-                    log(f"Push failed ({code}): {e}")
-        log(f"{label}: alerted {sent} phone(s)")
+                    log(f"Push failed ({code})")
+        log(f"Alerted {sent} phone(s)")
         if any(not str(x.get("endpoint", "")).startswith(APNS_HOST) or apns for x in subs) and not sent:
             failed.append(label)
     if failed:
         # Fail the run so GitHub emails the repo owner instead of failing silently.
-        raise SystemExit(f"No phone received the alert for {', '.join(failed)}")
+        raise SystemExit("No phone received a missed-dose alert")
 
 
 if __name__ == "__main__":
